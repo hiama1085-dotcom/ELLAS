@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر فساتين الأناقة | Elegance Dress</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"> ELLAS</div>
+        <nav>
+            <a href="#all-collection">الرئيسية (كل الفساتين)</a>
+            <a href="#royal-style">Endless </a>
+            <a href="#lace-style">Timeless</a>
+            <a href="#new-collection">الكوليكشن الجديد</a>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>⚜️</h1>
+            <p>Timeless. Endless. Elegant.</p>
+        </div>
+    </section>
+
+    <section id="all-collection" class="section-title">
+        <h2>الرئيسية</h2>
+    </section>
+
+    <section id="royal-style">
+        <h3 class="category-heading"> Endless</h3>
+        <div class="products-container">
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="royal1.jpg" alt="فستان ملكي فاخر" class="product-img">
+                <h3>فستان اللؤلؤ</h3>
+                <p class="price">1,200 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="royal2.jpg" alt="فستان مطرز ملكي" class="product-img">
+                <h3>فستان الاوركيد</h3>
+                <p class="price">1,450 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="royal3.jpg" alt="فستان كوين" class="product-img">
+                <h3>فستان البتلات</h3>
+                <p class="price">1,100 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="lace-style">
+        <h3 class="category-heading"> Timeless</h3>
+        <div class="products-container">
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="lace1.jpg" alt="فستان دانتيل ناعم" class="product-img">
+                <h3>فستان الحورية</h3>
+                <p class="price">1,200 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="lace2.jpg" alt="فستان دانتيل فرنسي" class="product-img">
+                <h3>فستان احمر فرنسي طويل</h3>
+                <p class="price">820 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="lace3.jpg" alt="فستان دانتيل كوتور" class="product-img">
+                <h3>فستان الؤلؤ البيج</h3>
+                <p class="price">1000 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="new-collection">
+        <h3 class="category-heading"> الكوليكشن الجديد</h3>
+        <div class="products-container">
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="new1.jpg" alt="فستان كوليكشن جديد" class="product-img">
+                <h3>فستان الخزامى</h3>
+                <p class="price">2000 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="new2.jpg" alt="فستان عصري" class="product-img">
+                <h3>فستان المحيط</h3>
+                <p class="price">1.900 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+            <div class="product-card" onclick="animateCard(this)">
+                <img src="new3.jpg" alt="فستان صيفي حرير" class="product-img">
+                <h3>فستان الالماس</h3>
+                <p class="price">1,500 ر.س</p>
+                <button class="add-to-cart-btn">إضافة للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 متجر فساتين الأناقة. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <audio id="click-sound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
